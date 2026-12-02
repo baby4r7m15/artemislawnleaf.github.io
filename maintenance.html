@@ -12,13 +12,8 @@
   <div class="wrap">
     <div class="brand-group">
       <a href="index.html" class="brand" data-brand>Artemis Lawn and Leaf</a>
-      <span class="status-pill"><span class="dot"></span>SYSTEM ONLINE</span>
+      <span class="status-pill"><span class="dot"></span>SYSTEM OFFLINE</span>
     </div>
-    <nav class="site-nav">
-      <a href="home">Home</a>
-      <a href="pricing">Pricing</a>
-      <!--<a href="calendar">Calendar</a>-->
-    </nav>
   </div>
 </header>
 
@@ -28,10 +23,6 @@
       <p class="tagline" id="tagline"></p>
       <h1 id="business-name">Artemis Lawn and Leaf</h1>
       <p class="description" id="description"></p>
-      <div class="cta-row">
-        <a class="btn primary" href="tel:" id="call-btn">Call now</a>
-        <a class="btn secondary" href="pricing.html">See pricing</a>
-      </div>
     </div>
     <div class="hero-art" id="hero-art"></div>
   </div>
@@ -49,7 +40,7 @@
   </div>
 </footer>
 
-<script src="site.js"></script>
+<script src="maint.js"></script>
 <script>
   initSite().then(({ config, season }) => {
     document.getElementById('tagline').textContent = config.business.tagline[season];
