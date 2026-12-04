@@ -4,16 +4,16 @@
     "tagline": {
       "spring": "Systems green — growth season is live.",
       "summer": "Peak season, fully deployed.",
-      "autumn": "Leaf Litter destroyed!",
+      "autumn": "Leaf litter destroyed!",
       "winter": "Winter mode engaged. Already out front."
     },
     "description": {
-      "spring": "Startup checks, first mows, and bed prep to bring your lawn back online after winter. Locally owned and operated, serving the Boise and Meridian area since 2025",
-      "summer": "Weekly mowing and weeding to keep your lawn looking fresh and green through the heat. lawn running at full performance through the heat. Locally owned and operated, serving the Boise and Meridian area since 2025.",
+      "spring": "Startup checks, first mows, and bed prep to bring your lawn back online after winter. Locally owned and operated, serving the Boise and Meridian area since 2025.",
+      "summer": "Weekly mowing and weeding to keep your lawn running at full performance through the heat. Locally owned and operated, serving the Boise and Meridian area since 2025.",
       "autumn": "We handle the leaf drop and the last remaining weeds before the ground freezes. Locally owned and operated, serving the Boise and Meridian area since 2025.",
       "winter": "From driveways to walkways, we keep your property clear and safe through the coldest months. Locally owned and operated, serving the Boise and Meridian area since 2025."
     },
-    "phone": " Text: (208)994-5679",
+    "phone": "Text: (208)994-5679",
     "email": "artielawnandleaf@gmail.com",
     "address": "Serving Boise and Meridian Idaho",
     "hours": "8am-8pm Closed Saturday and Sunday."
@@ -31,45 +31,55 @@
     "spring": [
       {
         "title": "Spring Startup",
-        "price": "From $",
-        "blurb": ""
+        "price": "From $85",
+        "blurb": "First mow, winter debris clearing, edging, and system checks to wake up your yard."
       },
       {
         "title": "Fertilization",
-        "price": "From $",
-        "blurb": ""
+        "price": "From $65",
+        "blurb": "Early-season nutrient application to build strong roots and crowd out spring weeds."
       },
       {
         "title": "Mulch & Bed Refresh",
-        "price": "From $",
-        "blurb": ""
+        "price": "From $120",
+        "blurb": "Bed clearing, weed barrier touch-ups, and fresh mulch installation for clean curb appeal."
       }
     ],
     "summer": [
       {
         "title": "Weekly Mowing",
         "price": "From $50/visit",
-        "blurb": "Consistent mowing and trimming on a weekly cycle through peak growth."
+        "blurb": "Consistent mowing, edging, and trimming on a weekly cycle through peak growth."
       },
       {
         "title": "Weeding",
         "price": "From $55",
-        "blurb": "Targeted treatment to keep weeds and summer pests off your lawn."
+        "blurb": "Targeted hand-pulling and spot treatment to keep weeds off your lawn and beds."
       }
     ],
     "autumn": [
       {
         "title": "Fall Cleanup",
-        "price": "From $85",
-        "blurb": "Leaf removal, bed clearing, and last minute weeding to close out the season."
+        "price": "From $100",
+        "blurb": "Leaf removal, bed clearing, and last-minute weeding to close out the season."
       },
       {
         "title": "Gutter & Yard Debris",
         "price": "From $150",
-        "blurb": "Gutter clearing and yard debris haul-away, so nothing clogs when the spring melt hits."
+        "blurb": "Gutter clearing and yard debris haul-away so nothing clogs when the winter weather hits."
       }
     ],
     "winter": [
+      {
+        "title": "Late Fall Cleanup",
+        "price": "From $100",
+        "blurb": "Final wet leaf removal and bed clearing before heavy snow settles in."
+      },
+      {
+        "title": "Gutter & Yard Debris",
+        "price": "From $150",
+        "blurb": "Gutter clearing and downspout flushing to prevent winter ice dams."
+      },
       {
         "title": "Snow Removal",
         "price": "From $45/visit",
@@ -81,9 +91,14 @@
         "blurb": "Sand and de-icing treatment for safe footing on steps and walkways."
       },
       {
-        "title": "Holiday Light Teardown",
+        "title": "Holiday Light Install",
         "price": "From $75",
-        "blurb": "Takedown, untangling, and storage of holiday lighting once the season wraps."
+        "blurb": "Installing holiday lighting and decorations for an easy, no-hassle season."
+      },
+      {
+        "title": "Holiday Light Teardown",
+        "price": "From $55",
+        "blurb": "Post-holiday light and decoration takedown starting in January, neatly packed and stored."
       }
     ]
   },
@@ -92,69 +107,69 @@
     "spring": [
       {
         "plan": "Single Visit",
-        "price": "$",
+        "price": "$85",
         "period": "per visit",
-        "details": "",
+        "details": "One-time spring startup cleanup, first cut, and winter debris removal.",
         "featured": false
       },
       {
         "plan": "Monthly Care",
-        "price": "$",
+        "price": "$190",
         "period": "per month",
-        "details": "",
+        "details": "Weekly mowing, edging, and basic bed weed control as growth ramps up.",
         "featured": true
       },
       {
         "plan": "Full Season",
-        "price": "$",
+        "price": "$510",
         "period": "Mar – May",
-        "details": "",
+        "details": "3 months of weekly spring care plus early fertilization. Save 10% upfront.",
         "featured": false
       }
     ],
     "summer": [
       {
         "plan": "Per Visit",
-        "price": "$",
+        "price": "$50",
         "period": "per mow",
-        "details": "",
+        "details": "Standard mow, edge, string trim, and hardscape blow-off.",
         "featured": false
       },
       {
         "plan": "Weekly Plan",
-        "price": "$",
+        "price": "$190",
         "period": "per month",
-        "details": "",
+        "details": "4 weekly mows per month with priority scheduling and spot weeding.",
         "featured": true
       },
       {
         "plan": "Full Season",
-        "price": "$",
+        "price": "$510",
         "period": "Jun – Aug",
-        "details": "",
+        "details": "All 12 summer weekly visits locked in and paid upfront. Save 10%.",
         "featured": false
       }
     ],
     "autumn": [
       {
         "plan": "Single Visit",
-        "price": "$85",
+        "price": "$100",
         "period": "per visit",
         "details": "One-time fall cleanup: leaves, beds, and yard waste.",
         "featured": false
       },
       {
         "plan": "Monthly Care",
-        "price": "$140",
+        "price": "$220",
         "period": "per month",
-        "details": "Weekly leaf removal, bed and yard cleaning.",
+        "details": "Weekly leaf removal, final mows, and bed clearing.",
         "featured": true
       },
       {
         "plan": "Full Season",
-        "price": "$360",
+        "price": "$595",
         "period": "Sep – Nov",
-        "details": "Everything above, scheduled and paid up front.",
+        "details": "3 months of weekly fall leaf care plus 1 gutter cleaning included.",
         "featured": false
       }
     ],
@@ -168,76 +183,17 @@
       },
       {
         "plan": "Monthly Plan",
-        "price": "$150",
+        "price": "$165",
         "period": "per month",
-        "details": "Unlimited clearing plus ice treatment on steps and walks.",
+        "details": "Priority snow clearing plus ice treatment on steps and walks.",
         "featured": true
       },
       {
         "plan": "Full Season",
-        "price": "$520",
+        "price": "$445",
         "period": "Dec – Feb",
-        "details": "Unlimited clearing and ice treatment, all winter. Save 15%.",
+        "details": "All-winter snow clearing and ice management. Save 10%.",
         "featured": false
-      }
-    ]
-  },
-
-  "calendar": {
-    "spring": [
-      {
-        "month": "March",
-        "tasks": []
-      },
-      {
-        "month": "April",
-        "tasks": []
-      },
-      {
-        "month": "May",
-        "tasks": []
-      }
-    ],
-    "summer": [
-      {
-        "month": "June",
-        "tasks": []
-      },
-      {
-        "month": "July",
-        "tasks": []
-      },
-      {
-        "month": "August",
-        "tasks": []
-      }
-    ],
-    "autumn": [
-      {
-        "month": "September",
-        "tasks": ["Weed treatment", "Schedule fall cleanup"]
-      },
-      {
-        "month": "October",
-        "tasks": ["Leaf removal begins", "Yard debris cleanup"]
-      },
-      {
-        "month": "November",
-        "tasks": ["Final leaf pickup", "Gutter clearing"]
-      }
-    ],
-    "winter": [
-      {
-        "month": "December",
-        "tasks": ["Snow removal on call", "Holiday light teardown", "Ice treatment as needed"]
-      },
-      {
-        "month": "January",
-        "tasks": ["Snow removal on call", "Ice treatment as needed"]
-      },
-      {
-        "month": "February",
-        "tasks": ["Snow removal on call", "Ice treatment as needed", "Spring plan consultations"]
       }
     ]
   }
